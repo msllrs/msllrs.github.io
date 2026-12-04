@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lilt 1.3.0</title>
+<link rel="icon" href="../icon.png">
+<style>
+  :root {
+    --bg: #f5f5f7; --text: #1d1d1f; --secondary: #6e6e73; --rule: #d2d2d7;
+    --button: #1d1d1f; --button-text: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #161617; --text: #f5f5f7; --secondary: #a1a1a6; --rule: #3a3a3c;
+      --button: #f5f5f7; --button-text: #1d1d1f;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #161617; --text: #f5f5f7; --secondary: #a1a1a6; --rule: #3a3a3c;
+    --button: #f5f5f7; --button-text: #1d1d1f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 64px 16px 96px; }
+  header { text-align: center; margin-bottom: 48px; }
+  header img { width: 128px; height: 128px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 16px 0 8px; letter-spacing: -0.01em; }
+  .version { color: var(--secondary); margin: 0 0 24px; }
+  .download {
+    display: inline-block; padding: 12px 24px; border-radius: 999px;
+    background: var(--button); color: var(--button-text);
+    font-weight: 600; text-decoration: none;
+  }
+  .download:hover { opacity: 0.88; }
+  h2 { font-size: 20px; margin: 40px 0 8px; padding-top: 24px; border-top: 1px solid var(--rule); }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin: 8px 0; }
+  code { font: 14px ui-monospace, "SF Mono", Menlo, monospace; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="../icon.png" alt="">
+  <h1>Lilt</h1>
+  <p class="version">Version 1.3.0</p>
+  <a class="download" href="https://github.com/msllrs/msllrs.github.io/releases/download/lilt-v1.3.0/Lilt-v1.3.0.dmg">Download Lilt 1.3.0</a>
+</header>
+<p>Lilt 1.3.0 brings licensing with a 14-day free trial, a hover button you can choose for song rows, Settings previews on your own wallpaper, and a round of polish and performance fixes.</p>
+<h2>Install</h2>
+<p>Download <strong>Lilt-v1.3.0.dmg</strong> and drag Lilt to Applications. It's signed with a Developer ID and notarized by Apple. Needs macOS 26.</p>
+<h2>What's new</h2>
+<ul>
+  <li><strong>Licensing:</strong> a 14-day free trial from the first-launch welcome, then Buy Lilt or enter your key in Settings ▸ License (or Lilt ▸ Enter License…); pasted keys are cleaned of stray spaces and line breaks</li>
+  <li><strong>Song rows' hover button:</strong> Add to Queue, Play Next, Start Mix, Like, Copy Link or None (Settings ▸ Lists ▸ Row control)</li>
+  <li><strong>Play counts:</strong> an artist's Top songs show their play count where a song has no length</li>
+  <li><strong>Settings previews on your wallpaper:</strong> once Lilt can see the desktop picture, every page's preview sits on it, and the title-bar button switches between the wallpaper and the playing song</li>
+  <li><strong>Tint strength</strong> moves to Settings ▸ Player and sets the player everywhere, with Rich backgrounds for the Small and Medium mini player</li>
+  <li><strong>Dock:</strong> Cover and Cover &amp; Badge icons sit in glass like a system icon</li>
+  <li><strong>On This Mac:</strong> the empty Home says how to get started and has Choose Folder… right there</li>
+  <li><strong>Notices:</strong> a click on a like or save notice opens Liked songs or the library it went to; notices set to stay show a dismiss button</li>
+  <li><strong>Settings:</strong> pages switch instantly from the sidebar, controls explain themselves in a small tip when you rest the pointer on them, and info popovers fit their words</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+  <li>Opening Settings no longer asks for access to the Documents folder</li>
+  <li>An artist's Top songs no longer offer a save that YouTube Music drops a few seconds later</li>
+  <li>A standby player that took over no longer plays silently</li>
+  <li>The live menu bar bars no longer keep listening while paused, and use far less of the main thread</li>
+  <li>Relaunching into a deep stack of pages is quicker</li>
+</ul>
+</main>
+</body>
+</html>
