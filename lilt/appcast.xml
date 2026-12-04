@@ -4,32 +4,24 @@
     <title>Lilt</title>
     <item>
       <title>Lilt 1.3.0</title>
-      <pubDate>Fri, 04 Dec 2026 19:53:01 GMT</pubDate>
+      <pubDate>Fri, 04 Dec 2026 20:16:12 GMT</pubDate>
       <sparkle:version>5</sparkle:version>
       <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[
-Lilt 1.3.0 brings licensing with a 14-day free trial, a hover button you can choose for song rows, Settings previews on your own wallpaper, and a round of polish and performance fixes.
+## New Features
+- Added a 14-day free trial and licensing
+- Added a choice of button for song rows on hover
+- Added play counts to artists' top songs
+- Added Settings previews on your wallpaper
+- Added Rich backgrounds for the Small and Medium mini player
+- Added glass to the Cover Dock icons
 
-## What's new
-
-- **Licensing:** a 14-day free trial from the first-launch welcome, then Buy Lilt or enter your key in Settings ▸ License (or Lilt ▸ Enter License…); pasted keys are cleaned of stray spaces and line breaks
-- **Song rows' hover button:** Add to Queue, Play Next, Start Mix, Like, Copy Link or None (Settings ▸ Lists ▸ Row control)
-- **Play counts:** an artist's Top songs show their play count where a song has no length
-- **Settings previews on your wallpaper:** once Lilt can see the desktop picture, every page's preview sits on it, and the title-bar button switches between the wallpaper and the playing song
-- **Tint strength** moves to Settings ▸ Player and sets the player everywhere, with Rich backgrounds for the Small and Medium mini player
-- **Dock:** Cover and Cover & Badge icons sit in glass like a system icon
-- **On This Mac:** the empty Home says how to get started and has Choose Folder… right there
-- **Notices:** a click on a like or save notice opens Liked songs or the library it went to; notices set to stay show a dismiss button
-- **Settings:** pages switch instantly from the sidebar, controls explain themselves in a small tip when you rest the pointer on them, and info popovers fit their words
-
-## Fixes
-
-- Opening Settings no longer asks for access to the Documents folder
-- An artist's Top songs no longer offer a save that YouTube Music drops a few seconds later
-- A standby player that took over no longer plays silently
-- The live menu bar bars no longer keep listening while paused, and use far less of the main thread
-- Relaunching into a deep stack of pages is quicker
+## Bug Fixes
+- Fixed Settings asking for access to Documents
+- Fixed saving an artist's top songs
+- Fixed a standby player playing silently
+- Fixed the menu bar bars listening while paused
 ]]></description>
       <enclosure url="https://github.com/msllrs/msllrs.github.io/releases/download/lilt-v1.3.0/Lilt-v1.3.0.zip" length="19347021" type="application/octet-stream" sparkle:edSignature="GJ05RJ9OykkpOOGqDAtzanwwkxHz13ubd5rFrMkrQcby/LuSg2mipgqcZ+etIpzmIllIdlXrfBaCNm0Coja0Dg=="/>
     </item>
