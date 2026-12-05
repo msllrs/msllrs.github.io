@@ -3,6 +3,26 @@
   <channel>
     <title>Lilt</title>
     <item>
+      <title>Lilt 1.3.1</title>
+      <pubDate>Sat, 05 Dec 2026 01:16:34 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://msllrs.github.io/lilt/1.3.1/</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[
+## New Features
+- Added a new update window with cards for what's new
+- Added a link to the full release notes
+- Added a shake for a license key that isn't recognized
+
+## Bug Fixes
+- Fixed the update window opening in one place and moving
+- Fixed a flash of Checking for Updates… before the answer
+- Fixed the update progress bar jumping back
+]]></description>
+      <enclosure url="https://github.com/msllrs/msllrs.github.io/releases/download/lilt-v1.3.1/Lilt-v1.3.1.zip" length="19412939" type="application/octet-stream" sparkle:edSignature="e8Kog5/t5LCSHsXrJ11n8+7YiI4y1mA52vkaeUnLSBb/D50j0GadufOoV8+xPPVVKXxCVUpS4jVbbfeYsH5RCQ=="/>
+    </item>
+    <item>
       <title>Lilt 1.3.0</title>
       <pubDate>Fri, 04 Dec 2026 23:55:05 GMT</pubDate>
       <sparkle:version>5</sparkle:version>
