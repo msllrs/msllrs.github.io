@@ -3,6 +3,36 @@
   <channel>
     <title>Lilt</title>
     <item>
+      <title>Lilt 1.4.1</title>
+      <pubDate>Mon, 07 Dec 2026 21:58:12 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://msllrs.github.io/lilt/1.4.1/</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[
+## New Features
+- Added Spotify's own Recently played to the top of Spotify's Home
+- Added Choose Notifications, to turn each kind of notice on or off
+- Added Automatically download and install updates, in Settings ▸ About
+- Added What's New, after an update and from the update window
+- Added Previous and Next Station buttons while radio plays
+- Added clearing a shortcut, by holding ⌥ over it in Settings ▸ Shortcuts
+- Changed the starting settings for new installs, with Rich tint and moving covers
+- Changed In-App Notifications to hide its options while it's off
+
+## Bug Fixes
+- Fixed Spotify coming to the front, and songs starting slowly, in the Spotify app
+- Fixed Spotify playlists that can't open showing as empty
+- Fixed edges showing on the window's corners with a Rich tint
+- Fixed the update window getting stuck on its progress bar
+- Fixed adding a station giving no notice
+- Fixed Shuffle and Repeat showing while an advert plays
+- Fixed tooltips leaving one word on a line
+- Fixed ⌘[ and ⌘] sitting low in Settings ▸ Shortcuts
+]]></description>
+      <enclosure url="https://github.com/msllrs/msllrs.github.io/releases/download/lilt-v1.4.1/Lilt-v1.4.1.zip" length="20316817" type="application/octet-stream" sparkle:edSignature="NMVvDlAs3/E9mWXiS6qNqNBaJrCZ0BY0vsm/+Q2oB/Ry0U3NuXtFV6Ea0LJjZjwHkqDR9ELTekbvROEdptc0Cw=="/>
+    </item>
+    <item>
       <title>Lilt 1.4.0</title>
       <pubDate>Mon, 07 Dec 2026 00:41:08 GMT</pubDate>
       <sparkle:version>7</sparkle:version>
