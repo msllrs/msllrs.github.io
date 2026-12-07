@@ -3,6 +3,39 @@
   <channel>
     <title>Lilt</title>
     <item>
+      <title>Lilt 1.4.0</title>
+      <pubDate>Mon, 07 Dec 2026 00:41:08 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://msllrs.github.io/lilt/1.4.0/</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[
+## New Features
+- Added Radio, with thousands of live stations to explore and add to your library
+- Added song names and covers for what a station is playing
+- Added swiping with two fingers to go back and forward between pages
+- Added pull down to search, in Settings ▸ Browsing
+- Added Shrink when you leave Lilt, in Settings ▸ Mini Player
+- Added moving album covers at every player size
+- Added Glare and Sheen lighting for covers
+- Added Lilt's own volume, with ⌘↑, ⌘↓ and ⌥⌘↓
+- Added ⇧⌘T for Keep on Top and ⌘] to go forward
+- Added a setting to hide the music notes
+- Added a notice in Lilt when an update is available
+- Added song counts and lengths to album and playlist headers
+- Added Clear Up Next, and similar songs when a list ends
+
+## Bug Fixes
+- Fixed an album in two shelves showing in only one
+- Fixed Liked Music missing its picture in the library
+- Fixed Play and Shuffle on long lists and artist pages
+- Fixed ⌘→ and ⌘← in the search field changing the song
+- Fixed a stray square of glass on the first click into a field
+- Fixed many On This Mac, Apple Music and Spotify details
+]]></description>
+      <enclosure url="https://github.com/msllrs/msllrs.github.io/releases/download/lilt-v1.4.0/Lilt-v1.4.0.zip" length="20148079" type="application/octet-stream" sparkle:edSignature="EzEgPbPVsAbPh6r7lO15RkW8IaQQ+Wh1BkPK53XgSHznpSgKBMYmalR4hIOKRd2gLJyUGsTiNvW9ymxMowc8Cg=="/>
+    </item>
+    <item>
       <title>Lilt 1.3.1</title>
       <pubDate>Sat, 05 Dec 2026 01:16:34 GMT</pubDate>
       <sparkle:version>6</sparkle:version>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lilt 1.4.0</title>
+<link rel="icon" href="../icon.png">
+<style>
+  :root {
+    --bg: #f5f5f7; --text: #1d1d1f; --secondary: #6e6e73; --rule: #d2d2d7;
+    --button: #1d1d1f; --button-text: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #161617; --text: #f5f5f7; --secondary: #a1a1a6; --rule: #3a3a3c;
+      --button: #f5f5f7; --button-text: #1d1d1f;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #161617; --text: #f5f5f7; --secondary: #a1a1a6; --rule: #3a3a3c;
+    --button: #f5f5f7; --button-text: #1d1d1f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 64px 16px 96px; }
+  header { text-align: center; margin-bottom: 48px; }
+  header img { width: 128px; height: 128px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 16px 0 8px; letter-spacing: -0.01em; }
+  .version { color: var(--secondary); margin: 0 0 24px; }
+  .download {
+    display: inline-block; padding: 12px 24px; border-radius: 999px;
+    background: var(--button); color: var(--button-text);
+    font-weight: 600; text-decoration: none;
+  }
+  .download:hover { opacity: 0.88; }
+  h2 { font-size: 20px; margin: 40px 0 8px; padding-top: 24px; border-top: 1px solid var(--rule); }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin: 8px 0; }
+  code { font: 14px ui-monospace, "SF Mono", Menlo, monospace; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="../icon.png" alt="">
+  <h1>Lilt</h1>
+  <p class="version">Version 1.4.0</p>
+  <a class="download" href="https://github.com/msllrs/msllrs.github.io/releases/download/lilt-v1.4.0/Lilt-v1.4.0.dmg">Download Lilt 1.4.0</a>
+</header>
+<p>Lilt 1.4.0 brings Radio, thousands of live stations beside your music services, with the song and its cover as stations play. It also adds gestures for getting around, a mini player that tucks itself away, and moving covers at every size.</p>
+<h2>Install</h2>
+<p>Download <strong>Lilt-v1.4.0.dmg</strong> and drag Lilt to Applications. It's signed with a Developer ID and notarized by Apple. Needs macOS 26.</p>
+<h2>What's new</h2>
+<ul>
+  <li><strong>Radio:</strong> a service of its own in Settings, needing no account. It opens on Explore, with Popular, Trending, what's popular where you are and a shelf for each genre. Add a station to your library from the player, or one by its stream's address. Home shows your stations, more of the genre they share and what's popular nearby. Stations go into Recently played.</li>
+  <li><strong>What's playing:</strong> a station's song and artist show in the player and Control Center, with the album's cover found by its name. A station without a logo wears its own site's icon. The player shows LIVE and Stop for a station, and leaves out Shuffle and Repeat.</li>
+  <li><strong>Swipe between pages:</strong> two fingers sideways go back a page or forward again; ⌘] goes forward. Turn it off in Settings ▸ Browsing ▸ Pages.</li>
+  <li><strong>Pull down to search:</strong> pull a list down past its top and let go to search, or filter a library shelf. Off until turned on in Settings ▸ Browsing ▸ Search.</li>
+  <li><strong>Shrink when you leave Lilt:</strong> in Settings ▸ Mini Player. Click another app and Lilt folds to the mini player; click its glass or cover, or Lilt in the Dock, and it opens again. Its buttons only do what they do.</li>
+  <li><strong>Moving covers:</strong> Animated artwork now plays at Small and Medium too, under the cover's light, and stays playing as you change size.</li>
+  <li><strong>Lighting:</strong> Settings ▸ Player ▸ Lighting picks the light on every cover: Spotlight, Glare, Sheen or None.</li>
+  <li><strong>Volume:</strong> Lilt keeps a level of its own, apart from the Mac's: Volume Up ⌘↑, Volume Down ⌘↓, Mute ⌥⌘↓.</li>
+  <li><strong>Keys:</strong> ⇧⌘T for Keep on Top; Settings ▸ Shortcuts shows each action's icon.</li>
+  <li><strong>Pages:</strong> album and playlist headers give their song count and length ("12 songs • 45:10"), which Settings ▸ Browsing can hide; an artist's shelves have See All; empty Albums and Artists start folded.</li>
+  <li><strong>Up Next:</strong> Clear Up Next, with Undo; when a list ends with Repeat off, the music plays on into similar songs.</li>
+  <li><strong>Music notes:</strong> Settings ▸ Browsing ▸ Songs can hide the notes drifting up from the playing song.</li>
+  <li><strong>On This Mac:</strong> sorts as the Music app does, reads Ogg tags, shows a big folder as it scans, finds a folder on a drive plugged back in, and scrubs from Control Center.</li>
+  <li><strong>Updates:</strong> an update Lilt finds on its own now says so in the panel, with Update to see what's new and install it.</li>
+  <li><strong>Disk image:</strong> a new look, with an icon of its own.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+  <li>An album in two shelves on a page shows in both, where one blinked in and out as you scrolled</li>
+  <li>Liked Music has its picture in the library</li>
+  <li>Play and Shuffle on long lists play all of it, from the first song that can play; an artist's Shuffle plays all their songs</li>
+  <li>⌘→ and ⌘← in the search field move the caret, instead of changing the song</li>
+  <li>A stray square of glass no longer hangs off Lilt on the first click into a field after launch</li>
+  <li>The filter's placeholder comes in in the page's colour, and opening the filter no longer fades the list</li>
+  <li>Apple Music library songs no longer offer Copy Link; a like that didn't take says so on Apple Music and Spotify</li>
+  <li>Home, Library and Explore kept from last time stay on screen when a refresh fails offline</li>
+  <li>Trial reminders wait until they can be seen; a licensed Mac whose clock ran ahead opens again</li>
+  <li>VoiceOver names the playhead and the player's toggles</li>
+</ul>
+</main>
+</body>
+</html>
