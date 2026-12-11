@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lilt 1.5.0</title>
+<link rel="icon" href="../icon.png">
+<style>
+  :root {
+    --bg: #f5f5f7; --text: #1d1d1f; --secondary: #6e6e73; --rule: #d2d2d7;
+    --button: #1d1d1f; --button-text: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #161617; --text: #f5f5f7; --secondary: #a1a1a6; --rule: #3a3a3c;
+      --button: #f5f5f7; --button-text: #1d1d1f;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #161617; --text: #f5f5f7; --secondary: #a1a1a6; --rule: #3a3a3c;
+    --button: #f5f5f7; --button-text: #1d1d1f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 64px 16px 96px; }
+  header { text-align: center; margin-bottom: 48px; }
+  header img { width: 128px; height: 128px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 16px 0 8px; letter-spacing: -0.01em; }
+  .version { color: var(--secondary); margin: 0 0 24px; }
+  .download {
+    display: inline-block; padding: 12px 24px; border-radius: 999px;
+    background: var(--button); color: var(--button-text);
+    font-weight: 600; text-decoration: none;
+  }
+  .download:hover { opacity: 0.88; }
+  h2 { font-size: 20px; margin: 40px 0 8px; padding-top: 24px; border-top: 1px solid var(--rule); }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin: 8px 0; }
+  code { font: 14px ui-monospace, "SF Mono", Menlo, monospace; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="../icon.png" alt="">
+  <h1>Lilt</h1>
+  <p class="version">Version 1.5.0</p>
+  <a class="download" href="https://github.com/msllrs/msllrs.github.io/releases/download/lilt-v1.5.0/Lilt-v1.5.0.dmg">Download Lilt 1.5.0</a>
+</header>
+<p>Lilt 1.5.0 adds a command palette, Artwork behind the window, Spinning artwork and a volume control on the player, a new welcome and sign-in, and fixes Spotify playing on after quitting, long notices stretching the player and more.</p>
+<h2>Install</h2>
+<p>Download <strong>Lilt-v1.5.0.dmg</strong> and drag Lilt to Applications. It's signed with a Developer ID and notarized by Apple. Needs macOS 26.</p>
+<h2>What's new</h2>
+<ul>
+  <li><strong>Command palette:</strong> ⌘K in Lilt, or ⌃⌥⌘K from any app (set in Settings ▸ Shortcuts ▸ From Anywhere), finds commands, pages and music by typing.</li>
+  <li><strong>Artwork:</strong> a third Tint strength in Settings ▸ Window and Settings ▸ Player lays the cover itself behind the window or the player, blurred, with an optional Animated background that plays the cover's moving artwork.</li>
+  <li><strong>Spinning artwork:</strong> at Small and Medium the player's cover can be a turning record, as the playing row's is, with its music notes.</li>
+  <li><strong>Volume:</strong> Settings ▸ Player ▸ Controls can put a volume button or slider on the player.</li>
+  <li><strong>Ambience:</strong> a badge on the cover shows what's playing while the drawer is shut; click it to open the drawer.</li>
+  <li><strong>Welcome and sign-in:</strong> a new first run, with a card for each service and the window taking on the picked service's colour.</li>
+  <li><strong>Back button:</strong> press and hold, or right-click, to jump back several pages at once.</li>
+  <li><strong>Notices:</strong> show the cover of what was saved, liked, queued or copied.</li>
+  <li><strong>Pages:</strong> Play reads Pause and Resume while the page's list is playing.</li>
+  <li><strong>Folding sections:</strong> open and close as one smooth drawer.</li>
+  <li><strong>Updates:</strong> Lilt checks every hour rather than once a day.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+  <li>Quitting Lilt while it plays through Spotify pauses Spotify</li>
+  <li>A song shows its length from the start, rather than 0:00 until it loads</li>
+  <li>Long notices no longer stretch the player</li>
+  <li>Long Spotify lists no longer stop early when a page comes back empty</li>
+  <li>A page no longer sticks on its loading placeholder</li>
+  <li>More albums find their moving cover</li>
+  <li>Large song counts are written with a comma, as 5,767</li>
+  <li>The disk image's window no longer shows white edges</li>
+</ul>
+</main>
+</body>
+</html>

@@ -3,6 +3,40 @@
   <channel>
     <title>Lilt</title>
     <item>
+      <title>Lilt 1.5.0</title>
+      <pubDate>Fri, 11 Dec 2026 11:54:27 GMT</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://msllrs.github.io/lilt/1.5.0/</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[
+## New Features
+- Added a command palette, with ⌘K in Lilt and ⌃⌥⌘K from any app
+- Added Artwork to Tint strength, laying the cover behind the window
+- Added Animated background for Artwork, in the window and the player
+- Added Spinning artwork, turning the player's cover into a record
+- Added a volume control to the player, in Settings ▸ Player ▸ Controls
+- Added a badge on the cover while ambience plays
+- Added a new welcome and sign-in, with a card for each service
+- Added holding the back button to jump back several pages
+- Added covers to notices, showing what was saved, liked or queued
+- Added Pause and Resume to a page's Play button while it's playing
+- Added smoother opening and closing for folding sections
+- Changed Lilt to check for updates every hour
+
+## Bug Fixes
+- Fixed Spotify playing on after quitting Lilt
+- Fixed a song showing 0:00 until it loaded
+- Fixed long notices stretching the player
+- Fixed long Spotify lists stopping early
+- Fixed a page staying on its loading placeholder
+- Fixed some albums missing their moving cover
+- Fixed large song counts missing their comma
+- Fixed the disk image window showing white edges
+]]></description>
+      <enclosure url="https://github.com/msllrs/msllrs.github.io/releases/download/lilt-v1.5.0/Lilt-v1.5.0.zip" length="22804998" type="application/octet-stream" sparkle:edSignature="YnPnx5LKIHAm/kFqAbZlhe5KVbsEOQ56uL/h+r4Cf0Ddddr1itctrMopToc3YEmJCjKaeuQEBGi0/HrwC9WVAA=="/>
+    </item>
+    <item>
       <title>Lilt 1.4.2</title>
       <pubDate>Tue, 08 Dec 2026 00:57:06 GMT</pubDate>
       <sparkle:version>9</sparkle:version>
