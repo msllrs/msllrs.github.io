@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lilt 1.6.0</title>
+<link rel="icon" href="../icon.png">
+<style>
+  :root {
+    --bg: #f5f5f7; --text: #1d1d1f; --secondary: #6e6e73; --rule: #d2d2d7;
+    --button: #1d1d1f; --button-text: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #161617; --text: #f5f5f7; --secondary: #a1a1a6; --rule: #3a3a3c;
+      --button: #f5f5f7; --button-text: #1d1d1f;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #161617; --text: #f5f5f7; --secondary: #a1a1a6; --rule: #3a3a3c;
+    --button: #f5f5f7; --button-text: #1d1d1f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 64px 16px 96px; }
+  header { text-align: center; margin-bottom: 48px; }
+  header img { width: 128px; height: 128px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 16px 0 8px; letter-spacing: -0.01em; }
+  .version { color: var(--secondary); margin: 0 0 24px; }
+  .download {
+    display: inline-block; padding: 12px 24px; border-radius: 999px;
+    background: var(--button); color: var(--button-text);
+    font-weight: 600; text-decoration: none;
+  }
+  .download:hover { opacity: 0.88; }
+  h2 { font-size: 20px; margin: 40px 0 8px; padding-top: 24px; border-top: 1px solid var(--rule); }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin: 8px 0; }
+  code { font: 14px ui-monospace, "SF Mono", Menlo, monospace; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="../icon.png" alt="">
+  <h1>Lilt</h1>
+  <p class="version">Version 1.6.0</p>
+  <a class="download" href="https://github.com/msllrs/msllrs.github.io/releases/download/lilt-v1.6.0/Lilt-v1.6.0.dmg">Download Lilt 1.6.0</a>
+</header>
+<p>Lilt 1.6.0 brings a square player, offline ambience for every music service and Explore for Apple Music and Spotify. It also fixes two YouTube Music issues that could make a track change unexpectedly loud or silent.</p>
+<h2>Install</h2>
+<p>Download <strong>Lilt-v1.6.0.dmg</strong> and drag Lilt to Applications. The app and disk image are signed with a Developer ID and notarized by Apple. Requires macOS 26 or later.</p>
+<h2>What's new</h2>
+<ul>
+  <li><strong>Square player.</strong> Choose Square under Settings ▸ Player ▸ Large player layout to fill the player with artwork. Keep the three glass playback buttons visible or reveal them on hover. The same choice applies to the Mini Player.</li>
+  <li><strong>Ambience.</strong> Pick five sounds in Settings ▸ Ambience and mix them with any music service. Ten sounds are available offline, including a crackling fire, a thunderstorm, a café and a summer night. Only the live feed needs a connection.</li>
+  <li><strong>Explore.</strong> Browse music on Apple Music and Spotify from the Explore page.</li>
+  <li><strong>Dock.</strong> Turn on Show Now Playing on hover in Settings ▸ Dock. Click Lilt in a visible bottom Dock, then hover over its icon within 30 seconds to see the song and artist. With Cover &amp; Badge, the badge can also show a live waveform.</li>
+  <li><strong>Lighting.</strong> Try Window, Vinyl, Halo and Prism reflections. Spinning discs get a subtle Vinyl reflection by default.</li>
+  <li><strong>Time remaining.</strong> Click the song length to switch between duration and time left.</li>
+  <li><strong>Hotkeys.</strong> Assign shortcuts for Up Next and Ambience in Settings ▸ Hotkeys. You can also disable the Mini Player in Settings.</li>
+</ul>
+<h2>More ways to play</h2>
+<ul>
+  <li>Open the command palette with ⌘K and type a time like <code>1:23</code> to jump there. Press ⇧Return on a song to play it next.</li>
+  <li>Search recent songs and pages, open liked songs, set a sleep timer in minutes or move the Mini Player to a corner from the palette.</li>
+  <li>Copy the current song as text or copy an album or playlist as a track list.</li>
+  <li>Open a random album from Library, shuffle other recently played songs or search radio stations by genre with <code>#</code>.</li>
+  <li>Move a song you queued to the top of Up Next. VoiceOver also offers queue actions directly on song rows.</li>
+</ul>
+<h2>Improvements and fixes</h2>
+<ul>
+  <li>Artwork grows and shrinks with the player as the title and controls move into place. The Dock and player discs spin in sync.</li>
+  <li>Lists respond faster to the pointer. Long queues open more smoothly, and notices follow the player when a drawer opens or closes.</li>
+  <li>YouTube Music keeps the next song silent while preparing it for gapless playback and applies your chosen volume at handover. Fixed a separate issue that could leave the next song muted.</li>
+  <li>LiveATC reconnects after dropped streams and leaves your music in Now Playing. Its airplane responds to transmissions while the drawer is in focus.</li>
+  <li>Covers flicker less when opening albums and playlists. Detail pages reserve room for artwork as they load.</li>
+  <li>The volume button stays on its chosen side, and the Ambience badge stays centred when switching player sizes.</li>
+  <li>Dismissing the license dialog clears an invalid key message.</li>
+</ul>
+</main>
+</body>
+</html>

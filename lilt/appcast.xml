@@ -3,6 +3,44 @@
   <channel>
     <title>Lilt</title>
     <item>
+      <title>Lilt 1.6.0</title>
+      <pubDate>Tue, 15 Dec 2026 19:56:38 GMT</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://msllrs.github.io/lilt/1.6.0/</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[
+## New Features
+- Choose Square for the Large player and show its glass controls only on hover
+- Mix offline ambience with music from any service
+- Choose your sounds in Settings ▸ Ambience
+- Browse Explore on Apple Music and Spotify
+- Preview Now Playing above the Dock icon after clicking Lilt
+- Add a live waveform to the Dock badge
+- Try Window, Vinyl, Halo and Prism lighting on covers
+- Click the song length to switch to time remaining
+- Set hotkeys for Up Next and Ambience
+- Type a time in the command palette to jump within a song
+- Press ⇧Return in the palette to play a song next
+- Copy an album or playlist as a track list
+
+## Improvements
+- Artwork and controls move together as you change player sizes
+- The Dock and player discs now spin in sync
+- Lists respond faster to the pointer and long queues open more smoothly
+- LiveATC reconnects after interruptions and its plane responds to speech
+
+## Bug Fixes
+- Fixed brief bursts of loud audio when YouTube Music prepared the next song
+- Fixed some songs starting silently after a gapless transition
+- Kept LiveATC from replacing your song in Now Playing
+- Reduced cover flicker and layout shifts when opening detail pages
+- Fixed the Ambience badge slipping out of place during a resize
+- Fixed an invalid license message lingering after closing the dialog
+]]></description>
+      <enclosure url="https://github.com/msllrs/msllrs.github.io/releases/download/lilt-v1.6.0/Lilt-v1.6.0.zip" length="26753527" type="application/octet-stream" sparkle:edSignature="FBfKVUIV5yKmn5hvQpJNnQxn6lOccGjiY21k6xLb4UY2szKDWDyBEiSItI8ajA4rwC5VmBzeA7vLrDd6aJN0BQ=="/>
+    </item>
+    <item>
       <title>Lilt 1.5.0</title>
       <pubDate>Fri, 11 Dec 2026 11:54:27 GMT</pubDate>
       <sparkle:version>10</sparkle:version>
