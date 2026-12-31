@@ -4,25 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lilt 1.7.0</title>
-<link rel="icon" href="icon.png">
-<link rel="icon" href="icon-dark.png" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.png?dock">
+<link rel="icon" href="icon-dark.png?dock" media="(prefers-color-scheme: dark)">
 <style>
   :root {
     --bg: #f5f5f7; --text: #1d1d1f; --secondary: #6e6e73; --rule: #d2d2d7;
     --button: #1d1d1f; --button-text: #fff;
-    --icon: url("icon.png");
+    --icon: url("icon.png?dock");
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
       --bg: #161617; --text: #f5f5f7; --secondary: #a1a1a6; --rule: #3a3a3c;
       --button: #f5f5f7; --button-text: #1d1d1f;
-      --icon: url("icon-dark.png");
+      --icon: url("icon-dark.png?dock");
     }
   }
   :root[data-theme="dark"] {
     --bg: #161617; --text: #f5f5f7; --secondary: #a1a1a6; --rule: #3a3a3c;
     --button: #f5f5f7; --button-text: #1d1d1f;
-    --icon: url("icon-dark.png");
+    --icon: url("icon-dark.png?dock");
   }
   * { box-sizing: border-box; }
   body {
@@ -34,9 +34,7 @@
   header { text-align: center; margin-bottom: 48px; }
   header::before {
     content: ""; display: block; width: 128px; height: 128px; margin: 0 auto;
-    background:
-      var(--icon) center / 104px 104px no-repeat,
-      radial-gradient(ellipse 54px 8px at 50% 90%, rgb(0 0 0 / 11%), transparent);
+    background: var(--icon) center / contain no-repeat;
   }
   h1 { font-size: 32px; line-height: 1.2; margin: 16px 0 8px; letter-spacing: -0.01em; }
   .version { color: var(--secondary); margin: 0 0 24px; }
