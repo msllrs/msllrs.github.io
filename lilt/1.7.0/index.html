@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lilt 1.7.0</title>
+<link rel="icon" href="icon.png">
+<link rel="icon" href="icon-dark.png" media="(prefers-color-scheme: dark)">
+<style>
+  :root {
+    --bg: #f5f5f7; --text: #1d1d1f; --secondary: #6e6e73; --rule: #d2d2d7;
+    --button: #1d1d1f; --button-text: #fff;
+    --icon: url("icon.png");
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #161617; --text: #f5f5f7; --secondary: #a1a1a6; --rule: #3a3a3c;
+      --button: #f5f5f7; --button-text: #1d1d1f;
+      --icon: url("icon-dark.png");
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #161617; --text: #f5f5f7; --secondary: #a1a1a6; --rule: #3a3a3c;
+    --button: #f5f5f7; --button-text: #1d1d1f;
+    --icon: url("icon-dark.png");
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 64px 16px 96px; }
+  header { text-align: center; margin-bottom: 48px; }
+  header::before {
+    content: ""; display: block; width: 128px; height: 128px; margin: 0 auto;
+    background:
+      var(--icon) center / 104px 104px no-repeat,
+      radial-gradient(ellipse 54px 8px at 50% 90%, rgb(0 0 0 / 11%), transparent);
+  }
+  h1 { font-size: 32px; line-height: 1.2; margin: 16px 0 8px; letter-spacing: -0.01em; }
+  .version { color: var(--secondary); margin: 0 0 24px; }
+  .download {
+    display: inline-block; padding: 12px 24px; border-radius: 999px;
+    background: var(--button); color: var(--button-text);
+    font-weight: 600; text-decoration: none;
+  }
+  .download:hover { opacity: 0.88; }
+  h2 { font-size: 20px; margin: 40px 0 8px; padding-top: 24px; border-top: 1px solid var(--rule); }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin: 8px 0; }
+  code { font: 14px ui-monospace, "SF Mono", Menlo, monospace; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Lilt</h1>
+  <p class="version">Version 1.7.0</p>
+  <a class="download" href="https://github.com/msllrs/msllrs.github.io/releases/download/lilt-v1.7.0/Lilt-v1.7.0.dmg">Download Lilt 1.7.0</a>
+</header>
+<p>Lilt 1.7.0 lets you flip an album over, watch music videos and save a whole listening session. It also gives you more room for Up Next and a way to get your queue back if you hit Play by mistake.</p>
+<h2>Install</h2>
+<p>Download <strong>Lilt-v1.7.0.dmg</strong> and drag Lilt to Applications. The app and disk image are signed with a Developer ID and notarized by Apple. Requires macOS 26 or later.</p>
+<h2>Turn the record over</h2>
+<ul>
+  <li><strong>Back covers.</strong> In the large Square player, click the flip button to browse the track list and play a song. Open the menu to look for a scan of the original back cover.</li>
+  <li><strong>Music videos.</strong> On supported YouTube Music tracks, switch between artwork and video without losing your place. The player fits the picture and reveals its controls on hover.</li>
+  <li><strong>Player spacing.</strong> Compact is the new default. Choose Comfortable to keep the previous spacing, or Flush to take the player right to the window edges. Find all three in Settings ▸ Player.</li>
+</ul>
+<h2>Save a listening session</h2>
+<ul>
+  <li><strong>Scenes.</strong> Put on an album, mix in a thunderstorm and set a sleep timer. Save it in Settings ▸ Ambience ▸ Scenes to bring back the queue, playback position, volume, sounds, timer and player appearance together.</li>
+  <li><strong>Listening History.</strong> Turn it on in your music service’s settings to keep a record on this Mac. Search by song, artist or album, then see what played just before and after a result.</li>
+  <li><strong>LiveATC.</strong> Find the nearest available airport from the feed menu or choose one by hand. Each airport shows its local time.</li>
+  <li><strong>Integrations.</strong> Connect a command-line tool or MCP client in Settings ▸ Integrations. Choose which tools can control playback, read your library or history, like songs and work with scenes.</li>
+</ul>
+<h2>More control over Up Next</h2>
+<ul>
+  <li>Drag the handle at the top of the player up to see more songs. Option-click it to close Up Next and Ambience together.</li>
+  <li>See when Lilt is still adding songs from a long playlist. If playing something new replaces your queue, use Undo to bring it back.</li>
+  <li>Press ⌘Return on a song in the command palette to open its album. Hold Option when copying a track list to include chapter times.</li>
+</ul>
+<h2>Browsing and playback</h2>
+<ul>
+  <li>Choose Home, Library or Resume where I left off in Settings ▸ Browsing. You can also try Collection, an experimental way to save music from different services together on this Mac.</li>
+  <li>Choose audio quality for YouTube Music and adaptive radio streams. Available quality depends on the service, subscription and stream.</li>
+  <li>Long playlists scroll more smoothly, and artwork follows the player as you change sizes.</li>
+  <li>Search keeps available results if one request fails. Switching accounts clears the previous library while the next one loads.</li>
+  <li>Pause now sticks while a song loads. Clearing Up Next stops late playlist results from refilling it, and turning off shuffle keeps the current song playing.</li>
+</ul>
+</main>
+</body>
+</html>

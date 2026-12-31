@@ -3,6 +3,42 @@
   <channel>
     <title>Lilt</title>
     <item>
+      <title>Lilt 1.7.0</title>
+      <pubDate>Thu, 31 Dec 2026 01:06:30 GMT</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://msllrs.github.io/lilt/1.7.0/</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[
+## New Features
+- Flip the Square player over to play tracks or see the album’s back cover
+- Switch between audio and video on supported YouTube Music tracks
+- Save your queue, volume and ambience together as a scene
+- Turn on Listening History to find a song and see what played around it
+- Drag the player handle up to see more of Up Next
+- Choose Comfortable, Compact or Flush spacing in Settings ▸ Player
+- Open Lilt to Home, Library or where you left off
+- Find the nearest available airport in the LiveATC menu
+- Connect a command-line tool or MCP client in Settings ▸ Integrations
+
+## Improvements
+- Undo a Play action that replaced your queue
+- See when Lilt is still adding songs to Up Next
+- Choose audio quality for YouTube Music and supported radio streams
+- Browse long playlists and switch player sizes more smoothly
+- Press ⌘Return on a song in the command palette to open its album
+- Option-click the player handle to close Up Next and Ambience together
+
+## Bug Fixes
+- Pausing while a song loads now keeps it paused
+- Clearing Up Next stops late playlist results from refilling it
+- Turning off shuffle keeps the current song playing
+- Search keeps available results if one request fails
+- Switching accounts clears the previous library while the next one loads
+]]></description>
+      <enclosure url="https://github.com/msllrs/msllrs.github.io/releases/download/lilt-v1.7.0/Lilt-v1.7.0.zip" length="31288492" type="application/octet-stream" sparkle:edSignature="G7OIBOj9YD+v57bCnaF9SO0Srsw89JwHPXk5iKNjMKhG+qvYUtcTubW/Mo7T3cKHbCQqN+Wqd0uJAc4Xh/u/Aw=="/>
+    </item>
+    <item>
       <title>Lilt 1.6.0</title>
       <pubDate>Tue, 15 Dec 2026 19:56:38 GMT</pubDate>
       <sparkle:version>11</sparkle:version>
